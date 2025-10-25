@@ -1,0 +1,7 @@
+Recibo: ORD-20251024195918
+Detalles:
+- Teclado + Envoltura de regalo : 230.00Q
+- Teclado : 225.00Q
+Subtotal: 455.00Q
+Impuesto (12%): 54.60Q
+Total: 509.60Q
